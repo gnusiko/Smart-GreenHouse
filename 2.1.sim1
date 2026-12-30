@@ -1,0 +1,43 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" >
+
+<item itemtype="MCU" CircId="mega8-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-8,52" rotation="0" hflip="1" vflip="-1" label="mega8-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="1 MHz" Program="firmware.hex" Auto_Load="false" saveEepr="true" Logic_Symbol="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" MainMcu="true" eeprom="1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2," SerialMon="-1" />
+
+<item itemtype="DS18B20" CircId="DS18B20-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-204,20" rotation="0" hflip="1" vflip="1" label="DS18B20-2" idLabPos="-24,-28" labelrot="0" valLabPos="-16,20" valLabRot="0" ROM="28 D1 14 C2 5E 00 00 3F " Temp="22 °C" TempInc="0.5 °C" />
+
+<item itemtype="Hd44780" CircId="Hd44780-7" mainComp="false" Show_id="true" Show_Val="false" Pos="-188,-140" rotation="0" hflip="1" vflip="1" label="Hd44780-7" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="Push" CircId="Push-8" mainComp="false" Show_id="false" Show_Val="false" Pos="116,156" rotation="0" hflip="1" vflip="1" label="Push-8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Push" CircId="Push-9" mainComp="false" Show_id="false" Show_Val="false" Pos="112,104" rotation="0" hflip="1" vflip="1" label="Push-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-15" mainComp="false" Show_id="false" Show_Val="false" Pos="-392,44" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-15" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Resistor" CircId="Resistor-16" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-332,44" rotation="0" hflip="1" vflip="1" label="Resistor-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="4.7 kΩ" />
+
+<item itemtype="Ground" CircId="Ground-18" mainComp="false" Show_id="false" Show_Val="false" Pos="-192,-96" rotation="0" hflip="1" vflip="1" label="Ground-18" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Node" CircId="Node-20" mainComp="false" Pos="-268,28" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="Fixed Voltage-15-outnod" endpinid="Resistor-16-lPin" pointList="-376,44,-348,44" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="Hd44780-7-dataPin7" endpinid="mega8-1-PORTD7" pointList="-92,-132,-92,-52,-16,-52" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="Hd44780-7-dataPin6" endpinid="mega8-1-PORTD6" pointList="-100,-132,-100,-44,-16,-44" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Hd44780-7-dataPin5" endpinid="mega8-1-PORTD5" pointList="-108,-132,-108,-36,-16,-36" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="mega8-1-PORTD3" endpinid="Hd44780-7-PinEn" pointList="-16,12,-156,12,-156,-132" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="mega8-1-PORTD2" endpinid="Hd44780-7-PinRS" pointList="-16,20,-172,20,-172,-132" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="Ground-18-Gnd" endpinid="Hd44780-7-PinRW" pointList="-192,-112,-164,-112,-164,-132" />
+
+<item itemtype="Connector" uid="Connector-32" startpinid="mega8-1-PORTD4" endpinid="Hd44780-7-dataPin4" pointList="-16,4,-116,4,-116,-132" />
+
+<item itemtype="Connector" uid="Connector-34" startpinid="Node-20-1" endpinid="mega8-1-PORTB0" pointList="-268,28,-268,-60,-16,-60" />
+
+<item itemtype="Connector" uid="Connector-35" startpinid="Resistor-16-rPin" endpinid="Node-20-0" pointList="-316,44,-268,44,-268,28" />
+
+<item itemtype="Connector" uid="Connector-36" startpinid="Node-20-2" endpinid="DS18B20-2-inPin" pointList="-268,28,-240,28" />
+
+</circuit>
